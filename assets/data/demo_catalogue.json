@@ -1,1 +1,102 @@
-
+[
+  {
+    "brand_name": "Dolo 650",
+    "active_ingredients": ["Paracetamol"],
+    "strength": "650 mg",
+    "dosage_form": "tablet",
+    "pack_quantity": 15,
+    "sample_price_inr": 33.0,
+    "equivalence_review": "verified_for_demo",
+    "source_note": "Illustrative demo catalogue entry (Paracetamol 650 mg tablet)"
+  },
+  {
+    "brand_name": "Paracetamol 650 (Generic)",
+    "active_ingredients": ["Paracetamol"],
+    "strength": "650 mg",
+    "dosage_form": "tablet",
+    "pack_quantity": 15,
+    "sample_price_inr": 15.0,
+    "equivalence_review": "verified_for_demo",
+    "source_note": "Illustrative demo equivalent (Jan Aushadhi / generic reference)"
+  },
+  {
+    "brand_name": "Pan 40",
+    "active_ingredients": ["Pantoprazole"],
+    "strength": "40 mg",
+    "dosage_form": "tablet",
+    "pack_quantity": 15,
+    "sample_price_inr": 155.0,
+    "equivalence_review": "verified_for_demo",
+    "source_note": "Illustrative demo catalogue entry (Pantoprazole 40 mg tablet)"
+  },
+  {
+    "brand_name": "Pantoprazole 40 (Generic)",
+    "active_ingredients": ["Pantoprazole"],
+    "strength": "40 mg",
+    "dosage_form": "tablet",
+    "pack_quantity": 15,
+    "sample_price_inr": 45.0,
+    "equivalence_review": "verified_for_demo",
+    "source_note": "Illustrative demo equivalent (Jan Aushadhi / generic reference)"
+  },
+  {
+    "brand_name": "Augmentin 625 Duo",
+    "active_ingredients": ["Amoxicillin", "Clavulanic Acid"],
+    "strength": "625 mg",
+    "dosage_form": "tablet",
+    "pack_quantity": 10,
+    "sample_price_inr": 223.0,
+    "equivalence_review": "verified_for_demo",
+    "source_note": "Illustrative demo catalogue entry (Amoxicillin 500 mg + Clavulanic Acid 125 mg tablet)"
+  },
+  {
+    "brand_name": "Amoxicillin + Clavulanate 625 (Generic)",
+    "active_ingredients": ["Amoxicillin", "Clavulanic Acid"],
+    "strength": "625 mg",
+    "dosage_form": "tablet",
+    "pack_quantity": 10,
+    "sample_price_inr": 90.0,
+    "equivalence_review": "verified_for_demo",
+    "source_note": "Illustrative demo equivalent (Jan Aushadhi / generic reference)"
+  },
+  {
+    "brand_name": "Telma 40",
+    "active_ingredients": ["Telmisartan"],
+    "strength": "40 mg",
+    "dosage_form": "tablet",
+    "pack_quantity": 15,
+    "sample_price_inr": 220.0,
+    "equivalence_review": "verified_for_demo",
+    "source_note": "Illustrative demo catalogue entry (Telmisartan 40 mg tablet)"
+  },
+  {
+    "brand_name": "Telmisartan 40 (Generic)",
+    "active_ingredients": ["Telmisartan"],
+    "strength": "40 mg",
+    "dosage_form": "tablet",
+    "pack_quantity": 15,
+    "sample_price_inr": 45.0,
+    "equivalence_review": "verified_for_demo",
+    "source_note": "Illustrative demo equivalent (Jan Aushadhi / generic reference)"
+  },
+  {
+    "brand_name": "Azithral 500",
+    "active_ingredients": ["Azithromycin"],
+    "strength": "500 mg",
+    "dosage_form": "tablet",
+    "pack_quantity": 5,
+    "sample_price_inr": 132.0,
+    "equivalence_review": "verified_for_demo",
+    "source_note": "Illustrative demo catalogue entry (Azithromycin 500 mg tablet)"
+  },
+  {
+    "brand_name": "Azithromycin 500 (Generic)",
+    "active_ingredients": ["Azithromycin"],
+    "strength": "500 mg",
+    "dosage_form": "tablet",
+    "pack_quantity": 5,
+    "sample_price_inr": 55.0,
+    "equivalence_review": "verified_for_demo",
+    "source_note": "Illustrative demo equivalent (Jan Aushadhi / generic reference)"
+  }
+]
